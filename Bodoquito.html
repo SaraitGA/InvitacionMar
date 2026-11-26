@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una cita contigo ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg,#ffe1ed,#fff4f7,#ffc6da);
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #a43c68;
+  overflow-x: hidden;
+}
+
+.card {
+  background: rgba(255,255,255,.88);
+  max-width: 410px;
+  width: 100%;
+  padding: 30px 23px;
+  text-align: center;
+  border-radius: 28px;
+  box-shadow: 0 12px 35px #d77c9c55;
+  border: 2px solid white;
+}
+
+.heart {
+  font-size: 55px;
+  animation: latido 1s infinite;
+}
+
+@keyframes latido {
+  50% { transform: scale(1.18); }
+}
+
+h1 { font-size: 27px; }
+
+.food { font-size: 75px; margin: 15px; }
+
+.details {
+  background: #fff0f5;
+  border-radius: 18px;
+  padding: 15px;
+  margin: 20px 0;
+  line-height: 1.8;
+}
+
+button {
+  background: #e66c98;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 24px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover { background: #cf4e80; }
+
+#respuesta {
+  display: none;
+  margin-top: 20px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+small { color: #c16a8a; }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="heart">💗</div>
+
+  <small>INVITACIÓN ESPECIAL PARA MI VIEJO GUAPO</small>
+
+ <h2>¡Vamos por comidita china!</h2>
+
+  <div class="food">🥡</div>
+
+  
+
+  <p>
+    Mi amor, quiero invitarte a comer algo
+    rico y pasar un ratito bonito contigo.
+  </p>
+
+  <div class="details">
+    📍 <b>Destino:</b> Comidita china Plaza del Rio<br>
+    ❤️ <b>Acompañante:</b> Tu novia perfecta, chula, guapa, hermosa, preciosa, todo que ver, la chuleta del marrano, bonita, encantadora o sea, yo jiji. 💋❤️<br>
+    🗓️ <b>Fecha:</b> Hoy precioso<br><br>
+
+    <b>Requisitos para asistir:</b><br>
+    Comerte toda la comidita que te echo mami suegra, pero no tanta tortilla
+    para que guardes espacio JAJAJA 🤭
+    <br><br>
+    Llevar esa carita hermosa y muchas
+    ganas de estar juntitos.❤️
+  </div>
+
+  <button onclick="aceptar()">
+    ¡ACEPTO LA CITA! ❤️
+  </button>
+
+  <div id="respuesta">
+    ¡SABÍA QUE DIRÍAS QUE SÍ!🥹💕 <br><br>
+    Invitación confirmada.<br>
+    Prepárate para comer rico,
+    recibir muchos besitos, abracitos y pasar
+    un ratito conmiguelonaa jajaja<br><br>
+    TE AMOO viejo sabroso. 💗
+  </div>
+
+</div>
+
+<script>
+function aceptar() {
+  document.getElementById("respuesta").style.display = "block";
+  document.querySelector("button").innerText = "CITA CONFIRMADA ❤️";
+  document.querySelector("button").disabled = true;
+}
+</script>
+
+</body>
+</html>
